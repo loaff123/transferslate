@@ -158,11 +158,16 @@ def exercise(browser, url, dest, width, height):
     assert all(m=='GET' and u.startswith(url) and u[len(url):] in WEB+[''] for m,u in requests),requests
     assert not errors,errors
     if width==1366:
+        # Use the same browser network stack for verification. A separate
+        # APIRequestContext can have different DNS and proxy routing.
+        assets=ctx.new_page()
         for name in WEB:
             if name=='.nojekyll':
                 continue
-            resp=ctx.request.get(url+('' if name=='index.html' else name))
+            resp=assets.goto(url+('' if name=='index.html' else name),wait_until='load')
             assert resp.ok and sha256(resp.body()).digest()==sha256(get(name)).digest(),name
+        assets.close()
+        assert not errors,errors
     ctx.close()
     print('PASS',width,height,'assets, layout, keyboard, both languages, count, branches, local import, downloads',flush=True)
 

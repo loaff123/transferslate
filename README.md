@@ -1,6 +1,6 @@
 # TransferSlate
 
-[简体中文](#简体中文)
+[Open the explorer](https://loaff123.github.io/transferslate/) · [简体中文](#简体中文)
 
 Four missing ballots can make A a possible winner in the club example. If the incomplete rankings are mistakenly treated as finished, it appears to take seven.
 
