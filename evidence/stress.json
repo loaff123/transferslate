@@ -1,0 +1,54 @@
+{
+  "seed": 209835,
+  "node": "v24.22.3",
+  "records": [
+    {
+      "i": 0,
+      "known": 4502070,
+      "groups": 200,
+      "k": 100000,
+      "paths": 2351,
+      "ms": 169.863,
+      "rssKiB": 49608,
+      "exportMs": 82.701,
+      "csvBytes": 9887418,
+      "peakKiB": 66684
+    },
+    {
+      "i": 1,
+      "known": 4801315,
+      "groups": 200,
+      "k": 100000,
+      "paths": 82,
+      "ms": 190.531,
+      "rssKiB": 83196,
+      "exportMs": 59.243,
+      "csvBytes": 9909554,
+      "peakKiB": 83324
+    },
+    {
+      "i": 2,
+      "known": 10000000,
+      "groups": 200,
+      "k": 100000,
+      "paths": 70560,
+      "ms": 187.809,
+      "rssKiB": 93736,
+      "exportMs": 101.569,
+      "csvBytes": 9317462,
+      "peakKiB": 112296
+    },
+    {
+      "i": 3,
+      "known": 10000000,
+      "groups": 1,
+      "k": 100000,
+      "paths": 40320,
+      "ms": 141.494,
+      "rssKiB": 123816,
+      "exportMs": 40.298,
+      "csvBytes": 10450262,
+      "peakKiB": 123816
+    }
+  ]
+}

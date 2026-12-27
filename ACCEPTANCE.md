@@ -1,0 +1,9 @@
+# Acceptance before implementation
+For 2–9 options and 1–200 grouped rows with up to 10 million recorded units, compute the exact least number of entirely unreported complete ballots needed for every full instant-runoff elimination order. Known rows may end permanently or be a prefix of a complete ranking. Fixed lowest-first tie priority. No repeats, weights, batch elimination, legal or probability claims.
+
+For a supplied 0–10 million outstanding ballots, list all possible winners and path counts. Give a compact legal completion and full count for any selected path at or above threshold. Reject bad data, impossible budgets and tampering. Compare to treating hidden tails as exhausted, and to a slower repeated single-budget search under the same 15 s / 384 MiB single-core limits. At least 30 mixed profiles, including ties, independent integer optimisation on ≥200 paths, brute-force small completions, conservation, negative controls and a published educational count. At least three 9-option pressure runs must enumerate 362880 paths and build summary within 5 s and 256 MiB each. Fail on a single disagreement in threshold, completion or winner set.
+
+Verify keyboard and bilingual edits, data privacy, all downloads, widths 320, 390, 768 and 1366 on Chromium at /transferslate/. Check offline examples, content hashes, archive rebuild and independent review before release.
+
+## Review extension
+To distinguish tie sensitivity from hidden rankings, report winner thresholds for a favourable fixed priority and for avoiding all elimination ties. For each path verify that these costs equal the minimum and maximum over all fixed tie lists for at least 20 profiles of three or four options. Replay both extremes. Do not equate a tie-free path with all possible tie rules producing the same winner. Keep the same stress limits.

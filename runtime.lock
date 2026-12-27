@@ -1,0 +1,7 @@
+Node.js 24.22.3
+Linux x86_64
+Optional validation
+Python 3.12.14
+pip 25.0.1
+Chromium 156.0.8078.79
+See requirements.txt for Python wheels.

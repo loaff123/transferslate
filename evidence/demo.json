@@ -1,0 +1,141 @@
+{
+  "missing": 4,
+  "paths": 5,
+  "total": 120,
+  "winners": [
+    "A",
+    "C",
+    "D"
+  ],
+  "endedWinners": [
+    "C",
+    "D"
+  ],
+  "options": [
+    {
+      "id": "A",
+      "min": 4,
+      "paths": 1,
+      "example": "EBDCA",
+      "endedMin": 7,
+      "anyPriority": {
+        "min": 3,
+        "order": "EBDCA"
+      },
+      "noLowTie": {
+        "min": 4,
+        "order": "EBDCA"
+      }
+    },
+    {
+      "id": "B",
+      "min": 57,
+      "paths": 0,
+      "example": "ACEDB",
+      "endedMin": 57,
+      "anyPriority": {
+        "min": 56,
+        "order": "ACEDB"
+      },
+      "noLowTie": {
+        "min": 57,
+        "order": "ACEDB"
+      }
+    },
+    {
+      "id": "C",
+      "min": 0,
+      "paths": 2,
+      "example": "EABDC",
+      "endedMin": 1,
+      "anyPriority": {
+        "min": 0,
+        "order": "EABDC"
+      },
+      "noLowTie": {
+        "min": 0,
+        "order": "EABDC"
+      }
+    },
+    {
+      "id": "D",
+      "min": 0,
+      "paths": 2,
+      "example": "EABCD",
+      "endedMin": 0,
+      "anyPriority": {
+        "min": 0,
+        "order": "EABCD"
+      },
+      "noLowTie": {
+        "min": 0,
+        "order": "EABCD"
+      }
+    },
+    {
+      "id": "E",
+      "min": 38,
+      "paths": 0,
+      "example": "BDACE",
+      "endedMin": 38,
+      "anyPriority": {
+        "min": 36,
+        "order": "BDACE"
+      },
+      "noLowTie": {
+        "min": 40,
+        "order": "ABDCE"
+      }
+    }
+  ],
+  "replay": [
+    {
+      "out": "E",
+      "tally": [
+        25,
+        24,
+        41,
+        43,
+        7
+      ],
+      "exhausted": 0,
+      "tied": "E"
+    },
+    {
+      "out": "B",
+      "tally": [
+        25,
+        24,
+        48,
+        43,
+        null
+      ],
+      "exhausted": 0,
+      "tied": "B"
+    },
+    {
+      "out": "D",
+      "tally": [
+        49,
+        null,
+        48,
+        43,
+        null
+      ],
+      "exhausted": 0,
+      "tied": "D"
+    },
+    {
+      "out": "C",
+      "tally": [
+        92,
+        null,
+        48,
+        null,
+        null
+      ],
+      "exhausted": 0,
+      "tied": "C"
+    }
+  ]
+}

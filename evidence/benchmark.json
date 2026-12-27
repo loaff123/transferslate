@@ -1,0 +1,435 @@
+{
+  "seed": 209835,
+  "jobs": 44,
+  "orders": 8874,
+  "queries": 141016,
+  "replays": 17748,
+  "different": 11,
+  "missed": 14,
+  "extra": 0,
+  "changed": 4188,
+  "worst": 1070,
+  "records": [
+    {
+      "i": 0,
+      "n": 5,
+      "groups": 11,
+      "k": 4,
+      "orders": 120,
+      "queries": 1386,
+      "lost": [
+        "A"
+      ]
+    },
+    {
+      "i": 1,
+      "n": 4,
+      "groups": 7,
+      "k": 0,
+      "orders": 24,
+      "queries": 230,
+      "lost": []
+    },
+    {
+      "i": 2,
+      "n": 4,
+      "groups": 7,
+      "k": 0,
+      "orders": 24,
+      "queries": 229,
+      "lost": []
+    },
+    {
+      "i": 3,
+      "n": 3,
+      "groups": 3,
+      "k": 0,
+      "orders": 6,
+      "queries": 44,
+      "lost": []
+    },
+    {
+      "i": 4,
+      "n": 3,
+      "groups": 5,
+      "k": 28,
+      "orders": 6,
+      "queries": 71,
+      "lost": []
+    },
+    {
+      "i": 5,
+      "n": 4,
+      "groups": 6,
+      "k": 15,
+      "orders": 24,
+      "queries": 304,
+      "lost": []
+    },
+    {
+      "i": 6,
+      "n": 5,
+      "groups": 7,
+      "k": 55,
+      "orders": 120,
+      "queries": 1686,
+      "lost": []
+    },
+    {
+      "i": 7,
+      "n": 6,
+      "groups": 8,
+      "k": 25,
+      "orders": 720,
+      "queries": 10725,
+      "lost": []
+    },
+    {
+      "i": 8,
+      "n": 3,
+      "groups": 9,
+      "k": 39,
+      "orders": 6,
+      "queries": 78,
+      "lost": []
+    },
+    {
+      "i": 9,
+      "n": 4,
+      "groups": 10,
+      "k": 39,
+      "orders": 24,
+      "queries": 325,
+      "lost": [
+        "C"
+      ]
+    },
+    {
+      "i": 10,
+      "n": 5,
+      "groups": 11,
+      "k": 12,
+      "orders": 120,
+      "queries": 1752,
+      "lost": []
+    },
+    {
+      "i": 11,
+      "n": 6,
+      "groups": 12,
+      "k": 47,
+      "orders": 720,
+      "queries": 10678,
+      "lost": []
+    },
+    {
+      "i": 12,
+      "n": 3,
+      "groups": 13,
+      "k": 40,
+      "orders": 6,
+      "queries": 76,
+      "lost": []
+    },
+    {
+      "i": 13,
+      "n": 4,
+      "groups": 14,
+      "k": 41,
+      "orders": 24,
+      "queries": 341,
+      "lost": []
+    },
+    {
+      "i": 14,
+      "n": 5,
+      "groups": 15,
+      "k": 8,
+      "orders": 120,
+      "queries": 1789,
+      "lost": []
+    },
+    {
+      "i": 15,
+      "n": 6,
+      "groups": 16,
+      "k": 76,
+      "orders": 720,
+      "queries": 11169,
+      "lost": [
+        "B",
+        "E"
+      ]
+    },
+    {
+      "i": 16,
+      "n": 3,
+      "groups": 17,
+      "k": 22,
+      "orders": 6,
+      "queries": 81,
+      "lost": []
+    },
+    {
+      "i": 17,
+      "n": 4,
+      "groups": 18,
+      "k": 55,
+      "orders": 24,
+      "queries": 345,
+      "lost": []
+    },
+    {
+      "i": 18,
+      "n": 5,
+      "groups": 19,
+      "k": 12,
+      "orders": 120,
+      "queries": 1833,
+      "lost": []
+    },
+    {
+      "i": 19,
+      "n": 6,
+      "groups": 20,
+      "k": 54,
+      "orders": 720,
+      "queries": 11340,
+      "lost": []
+    },
+    {
+      "i": 20,
+      "n": 3,
+      "groups": 21,
+      "k": 0,
+      "orders": 6,
+      "queries": 79,
+      "lost": []
+    },
+    {
+      "i": 21,
+      "n": 4,
+      "groups": 22,
+      "k": 60,
+      "orders": 24,
+      "queries": 356,
+      "lost": []
+    },
+    {
+      "i": 22,
+      "n": 5,
+      "groups": 23,
+      "k": 5,
+      "orders": 120,
+      "queries": 1826,
+      "lost": []
+    },
+    {
+      "i": 23,
+      "n": 6,
+      "groups": 24,
+      "k": 60,
+      "orders": 720,
+      "queries": 11661,
+      "lost": [
+        "F"
+      ]
+    },
+    {
+      "i": 24,
+      "n": 3,
+      "groups": 25,
+      "k": 66,
+      "orders": 6,
+      "queries": 80,
+      "lost": []
+    },
+    {
+      "i": 25,
+      "n": 4,
+      "groups": 26,
+      "k": 8,
+      "orders": 24,
+      "queries": 357,
+      "lost": []
+    },
+    {
+      "i": 26,
+      "n": 5,
+      "groups": 27,
+      "k": 44,
+      "orders": 120,
+      "queries": 1895,
+      "lost": [
+        "E"
+      ]
+    },
+    {
+      "i": 27,
+      "n": 6,
+      "groups": 28,
+      "k": 21,
+      "orders": 720,
+      "queries": 12001,
+      "lost": [
+        "D"
+      ]
+    },
+    {
+      "i": 28,
+      "n": 3,
+      "groups": 29,
+      "k": 21,
+      "orders": 6,
+      "queries": 86,
+      "lost": []
+    },
+    {
+      "i": 29,
+      "n": 4,
+      "groups": 30,
+      "k": 31,
+      "orders": 24,
+      "queries": 360,
+      "lost": []
+    },
+    {
+      "i": 30,
+      "n": 5,
+      "groups": 31,
+      "k": 15,
+      "orders": 120,
+      "queries": 1919,
+      "lost": []
+    },
+    {
+      "i": 31,
+      "n": 6,
+      "groups": 32,
+      "k": 27,
+      "orders": 720,
+      "queries": 11869,
+      "lost": []
+    },
+    {
+      "i": 32,
+      "n": 3,
+      "groups": 33,
+      "k": 12,
+      "orders": 6,
+      "queries": 84,
+      "lost": []
+    },
+    {
+      "i": 33,
+      "n": 4,
+      "groups": 34,
+      "k": 61,
+      "orders": 24,
+      "queries": 375,
+      "lost": []
+    },
+    {
+      "i": 34,
+      "n": 5,
+      "groups": 35,
+      "k": 72,
+      "orders": 120,
+      "queries": 1920,
+      "lost": []
+    },
+    {
+      "i": 35,
+      "n": 6,
+      "groups": 36,
+      "k": 52,
+      "orders": 720,
+      "queries": 12028,
+      "lost": []
+    },
+    {
+      "i": 36,
+      "n": 3,
+      "groups": 37,
+      "k": 18,
+      "orders": 6,
+      "queries": 89,
+      "lost": [
+        "B"
+      ]
+    },
+    {
+      "i": 37,
+      "n": 4,
+      "groups": 38,
+      "k": 33,
+      "orders": 24,
+      "queries": 374,
+      "lost": []
+    },
+    {
+      "i": 38,
+      "n": 5,
+      "groups": 39,
+      "k": 51,
+      "orders": 120,
+      "queries": 1962,
+      "lost": []
+    },
+    {
+      "i": 39,
+      "n": 6,
+      "groups": 40,
+      "k": 78,
+      "orders": 720,
+      "queries": 12240,
+      "lost": [
+        "B"
+      ]
+    },
+    {
+      "i": 40,
+      "n": 3,
+      "groups": 41,
+      "k": 45,
+      "orders": 6,
+      "queries": 87,
+      "lost": []
+    },
+    {
+      "i": 41,
+      "n": 4,
+      "groups": 42,
+      "k": 52,
+      "orders": 24,
+      "queries": 379,
+      "lost": [
+        "D"
+      ]
+    },
+    {
+      "i": 42,
+      "n": 5,
+      "groups": 43,
+      "k": 9,
+      "orders": 120,
+      "queries": 2003,
+      "lost": [
+        "A",
+        "B",
+        "E"
+      ]
+    },
+    {
+      "i": 43,
+      "n": 6,
+      "groups": 44,
+      "k": 10,
+      "orders": 720,
+      "queries": 12504,
+      "lost": [
+        "C"
+      ]
+    }
+  ]
+}
