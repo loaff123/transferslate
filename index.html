@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src data:">
+<title>TransferSlate · Instant runoff</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header><div class="wrap line">
+<div class="brand">
+<svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#0a514b"/><path d="M8 10h7c7 0 5 16 13 16M8 18h6c3 0 5 8 14 8M8 26h20" fill="none" stroke="#ffda7a" stroke-width="2.8" stroke-linecap="round"/></svg>TransferSlate <small data-i="tag"></small></div>
+<div class="line"><button id="help" class="quiet" data-i="rules"></button><button id="lang" lang="zh-Hans">简体中文</button></div>
+</div></header>
+<main class="wrap">
+<div class="line intro">
+<div><h1 data-i="title">Who can still win?</h1><p data-i="sub"></p></div>
+<div class="line controls"><select id="samples" aria-label="Example"></select><button id="edit" class="primary" data-i="edit"></button></div>
+</div>
+<section id="metrics" aria-label="Profile">
+<div class="entry"><label for="budget" data-i="budget"></label><div class="step"><button id="down" aria-label="Decrease">−</button><input inputmode="numeric" id="budget" value="4" autocomplete="off"><button id="up" aria-label="Increase">+</button></div></div>
+<div><span data-i="known"></span><strong id="recorded"></strong></div>
+<div><span data-i="hidden"></span><strong id="partial"></strong></div>
+<div><span data-i="paths"></span><strong id="count"></strong></div>
+<div><span data-i="possible"></span><strong id="winners"></strong></div>
+</section>
+<div id="alert" role="alert"></div>
+<div role="status" class="sr" id="status"></div>
+<div id="results" hidden>
+<p id="origin"></p>
+<p class="muted" id="credit" hidden><a id="creditLink">Australian Electoral Commission</a> · © Commonwealth of Australia 2017 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+<div class="layout">
+<section class="card">
+<h2 data-i="threshold"></h2><p class="muted" data-i="tip"></p>
+<div id="options"></div>
+<div class="note" id="note"></div><div id="priority"></div>
+</section>
+<section class="card">
+<div class="line"><h2 data-i="flow"></h2><button class="mini" id="svg">↓ SVG</button></div>
+<div id="scenario"></div>
+<div class="scroll" tabindex="0" id="figure" role="region" aria-label="Round chart"></div>
+<p class="muted" id="caption"></p>
+<details><summary data-i="table"></summary><div class="scroll" id="table"></div></details>
+</section>
+</div>
+<div class="layout lower">
+<section class="card">
+<h2 data-i="branch"></h2><p class="muted" data-i="branchTip"></p>
+<div id="steps"></div>
+<div id="choices"></div>
+</section>
+<section class="card">
+<h2 data-i="bound"></h2><p class="muted" id="explain"></p>
+<div id="ledger" class="scroll"></div>
+<details><summary data-i="source"></summary><div class="scroll" id="ballots"></div></details>
+</section>
+</div>
+<section class="card export">
+<h2 data-i="download"></h2><p class="muted" id="downloadNote"></p><div id="files"></div>
+</section>
+</div>
+<noscript>Enable JavaScript to compute counts in this browser.</noscript>
+<footer><p data-i="foot"></p><a href="https://github.com/loaff123/transferslate/blob/main/REPORT.md" data-i="report"></a></footer>
+</main>
+<dialog id="dialog"><div class="line"><h2 data-i="editor"></h2><button class="close" data-i="close"></button></div>
+<p data-i="editHelp"></p>
+<label for="raw" data-i="format"></label>
+<textarea id="raw" rows="12" spellcheck="false" maxlength="16385"></textarea>
+<label for="file" data-i="local"></label><input id="file" type="file" accept=".txt,text/plain">
+<div id="error" role="alert"></div>
+<button id="apply" class="primary" data-i="apply"></button>
+</dialog>
+<dialog id="method"><div class="line"><h2 data-i="rules"></h2><button class="close" data-i="close"></button></div><div id="guide"></div></dialog>
+</body></html>
